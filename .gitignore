@@ -1,0 +1,9 @@
+.env
+.env.local
+.DS_Store
+api
+bin/
+tmp/
+postgres_data/
+.gocache/
+.gomodcache/
